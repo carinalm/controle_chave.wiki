@@ -34,5 +34,5 @@ Nosso projeto visa solucionar este problema com um monitoramento continuo por me
 | ------------- | ------------- | -------------
 | Equipe de desenvolvimento | Aluno do Instituto Federal do Piauí campus Angical (INFO2B) | Desenvolver e Implementar o software.
 | Equipe de Gestão de Projeto | Aluno do Instituto Federal do Piauí campus Angical (INFO2B) | Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.
-| Clientes | Servidores e alunos do IFPI campus Angical | Disponibilizar informações sobre as chaves dos laboratórios .
+| Clientes | Servidores e alunos do IFPI campus Angical | Disponibilizar informações de como funciona o sistema atual das chaves dos laboratórios .
 
