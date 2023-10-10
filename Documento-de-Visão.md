@@ -15,8 +15,8 @@ A forma como se dá o controle e gestão das chaves,principalmente dos laborató
 
 Nosso projeto visa solucionar este problema por meio...
 ## 2.2 Instrução do problema
-| O  |Responsabilidade |E-mail |Github
-| ------------- | ------------- | -------------| -------------
-| Carina  | Página home e diagrama de caso de uso  |caang.2022119isinf06@aluno.ifpi.edu.br  | @carinalm
-| Keyla | Página Backlog do Produto e diagrama de caso de uso |caang.2022119isinf29@aluno.ifpi.edu.br   |  @keylamonteiro
-
+| O Problema seria  | a dificuldade no controle das informações quanto à vida acadêmica dos alunos
+| ------------- | -------------
+| que afeta | Página home e diagrama de caso de uso  
+| cujo impacto é | Página Backlog do Produto e diagrama de caso de uso 
+| uma boa solução seria | Página home e diagrama de caso de uso 
