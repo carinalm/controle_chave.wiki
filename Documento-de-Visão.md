@@ -13,18 +13,26 @@ Este documento descreve os detalhes sobre as características do software a ser 
 ## 2.1 Oportunidade de Negócios
 A forma como se dá o controle e gestão das chaves,principalmente dos laboratórios de informática , não se adequa às necessidades dos monitores, vigilantes, alunos e professores. Isso ocorre devido a pessoa levar a chave para casa, não ter acompanhamento das trocas de chaves entre as pessoas entre outros empecilhos.
 
-Nosso projeto visa solucionar este problema com um monitoramento continuo por meio de aplicação web/mobile para cadastrar as chaves e os seus responsáveis 
+Nosso projeto visa solucionar este problema com um monitoramento continuo por meio de aplicação web/mobile para cadastrar as chaves e os seus responsáveis.
 ## 2.2 Instrução do problema
 | O Problema seria  | Dificuldade de controlar/monitorar entrega das chaves dos setores
 | ------------- | -------------
-| que afeta | Servidores e alunos
-| cujo impacto é | Não ter limpeza nos laboratórios, precisar trocar fechadura/fazer outra chave, não saber com que está a chave 
-| uma boa solução seria | Uma aplicação web/mobile para cadastro das chaves e dos responsáveis
+| que afeta | Servidores e alunos.
+| cujo impacto é | Não ter limpeza nos laboratórios, precisar trocar fechadura/fazer outra chave, não saber com que está a chave.
+| uma boa solução seria | Uma aplicação web/mobile para cadastro das chaves e dos responsáveis.
 ## 2.3 Introdução de posição do produto
-| Para  | vigilantes,funcionarios da limpeza,professores e monitores
+| Para  | Vigilantes,funcionarios da limpeza,professores e monitores
 | ------------- | -------------
-| que | necessitam de uma ferramenta para o controle das chaves dos laboratórios 
-| ou(a) | os vigilantes do Instituto Federal do Piauí campus Angical
-| que | faz o controle das chaves e informatiza a localização de cada uma e também com qual pessoa ela está, mantendo os vigilantes cientes de tudo
-| diferente do | método tradicional feito manualmente pelos vigilantes por meio de um fixa
-| nosso produto | é um alternativa gratuita e funcional para solucionar o problema existente.
+| que | Necessitam de uma ferramenta para o controle das chaves dos laboratórios.
+| ou(a) | Os vigilantes do Instituto Federal do Piauí campus Angical.
+| que | Faz o controle das chaves e informatiza a localização de cada uma e também com qual pessoa ela está, mantendo os vigilantes cientes de tudo.
+| diferente do | Método tradicional feito manualmente pelos vigilantes por meio de um fixa.
+| nosso produto | É um alternativa gratuita e funcional para solucionar o problema existente.
+# 3. Descrições da parte interessada e do usuário
+## 3.1 Resumo da parte interessada
+| Nome  | Descrição | Responsabilidade
+| ------------- | ------------- | -------------
+| Equipe de desenvolvimento | Aluno do Instituto Federal do Piauí campus Angical (INFO2B) | Desenvolver e Implementar o software.
+| Equipe de Gestão de Projeto | Aluno do Instituto Federal do Piauí campus Angical (INFO2B) | Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.
+| Clientes | Servidores e alunos do IFPI campus Angical | Disponibilizar informações sobre as chaves dos laboratórios .
+
