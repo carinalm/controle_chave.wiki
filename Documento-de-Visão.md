@@ -38,7 +38,8 @@ Nosso projeto visa solucionar este problema com um monitoramento continuo por me
 ## 3.2 Principais necessidades da parte interessada
 | Necessidade  | Prioridade | Interesses | Solução atual | Solução proposta
 | ------------- | ------------- | ------------- | ------------- | -------------
-| Gerenciar as chaves dos laboratórios de informática e notificar os vigilantes o paradeiro das chaves |  Alta | Manter o controle diário de entrada e saída das chaves na guarita (Não perder nenhuma chave). | Os vigilantes possuem uma fixa com o horário, data e nome do responsável pelo controle das chaves, precisa de autorização de um professor do curso de informática por escrito ou verbal, mas é aberto uma exceção para o aluno que foi lá na guarita a mando de algum professor do curso. | Controlar as chaves dos laboratórios , saber com quem elas estão e lembrar o responsável de devolver ela à guarita com o auxílio de um software bem mais eficiente que uma fixa manual, como era o sistema anterior.
+| Gerenciar as chaves dos laboratórios de informática |  Alta | Manter o controle diário de entrada e saída das chaves na guarita | Os vigilantes possuem um ficha com o horário, data e nome do responsável pelo controle das chaves. | Controlar as chaves dos laboratórios , saber com quem elas estão e lembrar o responsável de devolver ela à guarita com o auxílio de um software bem mais eficiente que uma fixa manual, como era o sistema anterior.
+| Notificar os vigilantes o paradeiro das chaves |  Alta | Não perder nenhuma chave | Precisa de autorização de um professor do curso de informática por escrito ou verbal, mas é aberto uma exceção para o aluno que foi lá na guarita a mando de algum professor do curso. | ...
 # 4. Visão geral do produto
 ## 4.1 Perspectiva do produto
 O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos alunos utilizando...
