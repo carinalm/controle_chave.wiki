@@ -1,11 +1,18 @@
 # 1. Introdução
-# 1.1 Propósito
+## 1.1 Propósito
 Este documento tem como objetivo organizar o controle de chaves do Instituto Federal do Piauí campus Angical.
-# 1.2 Escopo
+## 1.2 Escopo
 Este projeto tem como finalidade suprir a necessidade do controle e gerenciamento da entrega das chaves nos setores dos laboratórios de informática da escola.
 
 A direção busca uma solução em software para substituir a forma manual de identificação da entrega das chaves ao seus servidores e alunos. 
 
 O software, a ser implementado, deve permitir indentificar o servidor e/ou aluno da posse das chaves, assim como(data e hora) esta foi entregue e devolvida. A solução não implementa a reserva de espaços da escola.
-# 1.3 Visão Geral
+## 1.3 Visão Geral
 Este documento descreve os detalhes sobre as características do software a ser desenvolvido, para substituir a organização manual sobre o controle de chaves por um sistema tecnológico e mais eficiente.
+# 2. Posição
+## 2.1 Oportunidade de Negócios
+A forma como se dá o controle e gestão das chaves,principalmente dos laboratórios de informática , não se adequa às necessidades dos monitores, vigilantes, alunos e professores. Isso ocorre devido a pessoa levar a chave para casa, não ter acompanhamento das trocas de chaves entre as pessoas entre outros empecilhos.
+
+Nosso projeto visa solucionar este problema por meio...
+## 2.2 Instrução do problema
+
