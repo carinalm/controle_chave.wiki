@@ -20,4 +20,4 @@ Nosso projeto visa solucionar este problema por meio...
 | que afeta | Página home e diagrama de caso de uso  
 | cujo impacto é | Página Backlog do Produto e diagrama de caso de uso 
 | uma boa solução seria | Página home e diagrama de caso de uso 
-# 2.3 Instrução de posição do produto
+## 2.3 Introdução de posição do produto
