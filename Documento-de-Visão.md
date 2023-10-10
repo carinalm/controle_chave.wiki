@@ -1,4 +1,4 @@
-## ## # 1. Introdução
+# 1. Introdução
 ## 1.1 Propósito
 Este documento tem como objetivo organizar o controle de chaves do Instituto Federal do Piauí campus Angical.
 ## 1.2 Escopo
@@ -38,7 +38,7 @@ Nosso projeto visa solucionar este problema com um monitoramento continuo por me
 ## 3.2 Principais necessidades da parte interessada
 | Necessidade  | Prioridade | Interesses | Solução atual | Solução proposta
 | ------------- | ------------- | ------------- | ------------- | -------------
-| Gerenciar as chaves dos laboratórios de informática |  Alta | Manter o controle diário de entrada/saída das chaves na guarita | ... | ...
+| Gerenciar as chaves dos laboratórios de informática |  Alta | Manter o controle diário de entrada e saída das chaves na guarita | ... | ...
 | Notificar os vigilantes o paradeiro das chaves |  Alta | Não perder nenhuma chave | Os vigilantes possuem um fixa com o horário, data e nome do responsável pelo controle das chaves, precisa de autorização por escrito ou verbal mas é aberto uma exceção para o aluno que foi lá na guarita a mando de algum professor de informática. | ...
 # 4. Visão geral do produto
 ## 4.1 Perspectiva do produto
