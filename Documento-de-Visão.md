@@ -13,11 +13,11 @@ Este documento descreve os detalhes sobre as características do software a ser 
 ## 2.1 Oportunidade de Negócios
 A forma como se dá o controle e gestão das chaves,principalmente dos laboratórios de informática , não se adequa às necessidades dos monitores, vigilantes, alunos e professores. Isso ocorre devido a pessoa levar a chave para casa, não ter acompanhamento das trocas de chaves entre as pessoas entre outros empecilhos.
 
-Nosso projeto visa solucionar este problema por meio...
+Nosso projeto visa solucionar este problema com um monitoramento continuo por meio de aplicação web/mobile para cadastrar as chaves e os seus responsáveis 
 ## 2.2 Instrução do problema
-| O Problema seria  | a dificuldade no controle das informações quanto à vida acadêmica dos alunos
+| O Problema seria  | Dificuldade de controlar/monitorar entrega das chaves dos setores
 | ------------- | -------------
-| que afeta | Página home e diagrama de caso de uso  
-| cujo impacto é | Página Backlog do Produto e diagrama de caso de uso 
-| uma boa solução seria | Página home e diagrama de caso de uso 
+| que afeta | Servidores e alunos
+| cujo impacto é | Não ter limpeza nos laboratórios, precisar trocar fechadura/fazer outra chave, não saber com que está a chave 
+| uma boa solução seria | Uma aplicação web/mobile para cadastro das chaves e dos responsáveis
 ## 2.3 Introdução de posição do produto
