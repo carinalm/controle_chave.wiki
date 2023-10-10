@@ -7,3 +7,5 @@ Este projeto tem como finalidade suprir a necessidade do controle e gerenciament
 A direção busca uma solução em software para substituir a forma manual de identificação da entrega das chaves ao seus servidores e alunos. 
 
 O software, a ser implementado, deve permitir indentificar o servidor e/ou aluno da posse das chaves, assim como(data e hora) esta foi entregue e devolvida. A solução não implementa a reserva de espaços da escola.
+# 1.3 Visão Geral
+Este documento descreve os detalhes sobre as características do software a ser desenvolvido, para substuir a organização manual sobre o controle de chves por um sistema mais eficiente.
