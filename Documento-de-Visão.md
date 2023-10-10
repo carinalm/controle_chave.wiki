@@ -8,4 +8,4 @@ A direção busca uma solução em software para substituir a forma manual de id
 
 O software, a ser implementado, deve permitir indentificar o servidor e/ou aluno da posse das chaves, assim como(data e hora) esta foi entregue e devolvida. A solução não implementa a reserva de espaços da escola.
 # 1.3 Visão Geral
-Este documento descreve os detalhes sobre as características do software a ser desenvolvido, para substuir a organização manual sobre o controle de chves por um sistema mais eficiente.
+Este documento descreve os detalhes sobre as características do software a ser desenvolvido, para substituir a organização manual sobre o controle de chaves por um sistema tecnológico e mais eficiente.
