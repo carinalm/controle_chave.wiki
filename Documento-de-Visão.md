@@ -1,4 +1,4 @@
-# 1. Introdução
+## ## # 1. Introdução
 ## 1.1 Propósito
 Este documento tem como objetivo organizar o controle de chaves do Instituto Federal do Piauí campus Angical.
 ## 1.2 Escopo
@@ -34,5 +34,10 @@ Nosso projeto visa solucionar este problema com um monitoramento continuo por me
 | ------------- | ------------- | -------------
 | Equipe de desenvolvimento | Aluno do Instituto Federal do Piauí campus Angical (INFO2B) | Desenvolver e Implementar o software.
 | Equipe de Gestão de Projeto | Aluno do Instituto Federal do Piauí campus Angical (INFO2B) | Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.
-| Clientes | Servidores e alunos do IFPI campus Angical | Disponibilizar informações de como funciona o sistema atual das chaves dos laboratórios .
+| Clientes | Servidores e alunos do IFPI campus Angical | Disponibilizar informações de como funciona o sistema atual das chaves dos laboratórios.
+## 3.2 Principais necessidades da parte interessada
+| Necessidade  | Prioridade | Interesses | Solução atual | Solução proposta
+| ------------- | ------------- | ------------- | ------------- | -------------
+| Gerenciar as chaves dos laboratórios de informática |  Alta | Manter o controle diário de entrada/saída das chaves na guarita | ... | ...
+| Notificar os vigilantes o paradeiro das chaves |  Alta | Não perder nenhuma chave | ... | ...
 
