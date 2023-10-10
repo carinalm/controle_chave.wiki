@@ -21,3 +21,10 @@ Nosso projeto visa solucionar este problema com um monitoramento continuo por me
 | cujo impacto é | Não ter limpeza nos laboratórios, precisar trocar fechadura/fazer outra chave, não saber com que está a chave 
 | uma boa solução seria | Uma aplicação web/mobile para cadastro das chaves e dos responsáveis
 ## 2.3 Introdução de posição do produto
+| Para  | vigilantes,funcionarios da limpeza,professores e monitores
+| ------------- | -------------
+| que | necessitam de uma ferramenta para o controle das chaves dos laboratórios 
+| ou(a) | os vigilantes do Instituto Federal do Piauí campus Angical
+| que | faz o controle das chaves e informatiza a localização de cada uma e também com qual pessoa ela está, mantendo os vigilantes cientes de tudo
+| diferente do | método tradicional feito manualmente pelos vigilantes por meio de um fixa
+| nosso produto | é um alternativa gratuita e funcional para solucionar o problema existente.
