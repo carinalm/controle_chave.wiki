@@ -4,6 +4,6 @@ Este documento tem como objetivo organizar o controle de chaves do Instituto Fed
 # 1.2 Escopo
 Este projeto tem como finalidade suprir a necessidade do controle e gerenciamento da entrega das chaves nos setores dos laboratórios de informática da escola.
 
-A direção busca uma solução em software para substituir a forma manual de identificação;;;; um sistema previamente implementado, sendo que, deve possuir como característica fundamental a confiabilidade.
+A direção busca uma solução em software para substituir a forma manual de identificação da entrega das chaves ao seus servidores e alunos. 
 
-O software, a ser implementado, deve monitorar a presença e atividades escolares dos alunos mantendo os responsáveis informados.
+O software, a ser implementado, deve permitir indentificar o servidor e/ou aluno da posse das chaves, assim como(data e hora) aos seus servidores e alunos. 
