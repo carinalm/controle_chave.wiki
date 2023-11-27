@@ -6,18 +6,29 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 # 2. Visão dos Casos de Uso
 ![Diagrama de caso de uso drawio](https://github.com/carinalm/controle_chave/assets/144709288/a166ceae-75b1-4e3b-8792-a2035969e78d)
 ## 2.1 Atores de Caso de Uso
-|Ator |Descrição |
+|Ator | Descrição |
 | ------------- | ------------- 
 | Vigilante | Eu como vigilante gostaria que as chaves fossem devolvidas corretamente ao terminar as atividades diárias do campus
 | Coordenador  | Eu como coordenador gostaria que cada chave seja cadastrada no nome do responsável que a pegou 
 | Professor |Eu como professor gostaria que tivesse um aviso no momento da devolução da chave 
 | Usuário  | Eu como usuário gostaria de encontrar o responsável pela chave de maneira fácil 
 ## 2.2 Descrição de Casos de Uso
-|Ator |Descrição |
+|Caso de Uso | Descrição |
 | ------------- | ------------- 
-| Vigilante | Eu como vigilante gostaria que as chaves fossem devolvidas corretamente ao terminar as atividades diárias do campus
-| Coordenador  | Eu como coordenador gostaria que cada chave seja cadastrada no nome do responsável que a pegou 
-| Professor |Eu como professor gostaria que tivesse um aviso no momento da devolução da chave 
-| Usuário  | Eu como usuário gostaria de encontrar o responsável pela chave de maneira fácil 
+| UC01 | Eu como vigilante gostaria que as chaves fossem devolvidas corretamente ao terminar as atividades diárias do campus
+| UC02  | Eu como coordenador gostaria que cada chave seja cadastrada no nome do responsável que a pegou 
+| UC03 |Eu como professor gostaria que tivesse um aviso no momento da devolução da chave 
+| UC04  | Eu como usuário gostaria de encontrar o responsável pela chave de maneira fácil
+| UC05 | ...
+| UC06 | ...
+| UC07 | ...
+| UC08 | ...
+| UC09 | ...
+| UC10 | ...
+| UC11 | ...
+| UC12 | ...
+| UC13 | ...
+| UC14 | ...
+ 
 # 3. Visão Lógica
 ## 3.1 Classe
