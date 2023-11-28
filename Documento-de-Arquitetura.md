@@ -32,3 +32,5 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
  
 # 3. Visão Lógica
 ## 3.1 Classe
+![image](https://github.com/carinalm/controle_chave/assets/144709288/ed95523e-add1-4a60-b414-91c63b95c648)
+
