@@ -1,6 +1,6 @@
-# 1.Introdução
+# 1. Introdução
 ## 1.1 Finalidade
-Este documento possui como finalidade a elucidação das questões relacionadas à implementação arquitetural do projeto Escola-X, desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software, que possui como cliente principal a diretoria da escola CEM 01 do Gama.
+Este documento possui como finalidade trazer questões relacionadas à implementação arquitetural do projeto controle de chaves, idealizado na disciplina Análise e Projeto de Sistemas, que possui como cliente principal a direção da escola IFPI - Campus Angical.
 ## 1.2 Escopo
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 # 2. Visão dos Casos de Uso
@@ -8,27 +8,13 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 2.1 Atores de Caso de Uso
 |Ator | Descrição |
 | ------------- | ------------- 
-| Vigilante | Eu como vigilante gostaria que as chaves fossem devolvidas corretamente ao terminar as atividades diárias do campus
-| Coordenador  | Eu como coordenador gostaria que cada chave seja cadastrada no nome do responsável que a pegou 
-| Professor |Eu como professor gostaria que tivesse um aviso no momento da devolução da chave 
-| Usuário  | Eu como usuário gostaria de encontrar o responsável pela chave de maneira fácil 
+| Usuário | Usuário padrão do sistema, que realiza as funções básicas: transferir chaves, ver histórico de posse das chaves e ter posse de chave cadastrada em seu nome.
+| Coordenador  | Responsável por gerar autorização das chaves
 ## 2.2 Descrição de Casos de Uso
 |Caso de Uso | Descrição |
 | ------------- | ------------- 
-| UC01 | Eu como vigilante gostaria que as chaves fossem devolvidas corretamente ao terminar as atividades diárias do campus
-| UC02  | Eu como coordenador gostaria que cada chave seja cadastrada no nome do responsável que a pegou 
-| UC03 |Eu como professor gostaria que tivesse um aviso no momento da devolução da chave 
-| UC04  | Eu como usuário gostaria de encontrar o responsável pela chave de maneira fácil
-| UC05 | ...
-| UC06 | ...
-| UC07 | ...
-| UC08 | ...
-| UC09 | ...
-| UC10 | ...
-| UC11 | ...
-| UC12 | ...
-| UC13 | ...
-| UC14 | ...
+| Login | Entrar no sistema usando as credencias do SUAP.
+
  
 # 3. Visão Lógica
 ## 3.1 Classe
