@@ -24,18 +24,19 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ### 3.2.1 Cartão CRC
 
 ### 3.2.2 Lógica das Responsabilidades
+### 
 **Classe:** Posse
 
-**Responsabilidade:** cadastrar() - Cadastrar a posse de uma chave para um usuário.
-
+**Responsabilidade:** cadastrar() - cadastrar a posse de uma chave para um usúario.
 * Criar um objeto usuário com os dados repassados.
 * Criar um objeto chave com os dados repassados.
-* Verificar se o usuário existe
-* Verificar se a chave existe
-* Verificar se a chave está disponível
-* Verificar autorização do usuário para posse da chave
+* Verificar se o usuário existe.
+* Verificar se a chave existe.
+* Verificar se a chave está disponível.
+* Verificar autorização do usuário para posse da chave.
+
 Responsabilidade: emAberto() - Listar as chaves não devolvidas.
 
-* Verificar as posses sem data de devolução
-* Criar uma lista de posses em abertos
-* Exibir os dados dos usuários e das chaves da lista de posses em abertos
+* Verificar as posses sem data de devolução.
+* Criar uma lista de posses em abertos.
+* Exibir os dados dos usuários e das chaves da lista de posses em abertos.
