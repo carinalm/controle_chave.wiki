@@ -20,12 +20,13 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 3.1 Classe
 ![image](https://github.com/carinalm/controle_chave/assets/144709288/ed95523e-add1-4a60-b414-91c63b95c648)
 ## 3.2 Colaboração entre Classes
-O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
+* O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
 ### 3.2.1 Cartão CRC
 
 ### 3.2.2 Lógica das Responsabilidades
-Classe: Posse
-Responsabilidade: cadastrar() - Cadastrar a posse de uma chave para um usuário.
+**Classe:** Posse
+
+**Responsabilidade:** cadastrar() - Cadastrar a posse de uma chave para um usuário.
 
 * Criar um objeto usuário com os dados repassados.
 * Criar um objeto chave com os dados repassados.
