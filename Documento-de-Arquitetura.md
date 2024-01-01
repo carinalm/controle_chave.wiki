@@ -22,7 +22,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 3.2 Colaboração entre Classes
 * O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
 ### 3.2.1 Cartão CRC
-
+![image](https://docs.google.com/document/d/1c5awYfnF0ij-psfzGRfTzK9OrNZpA_vCOCy7D3FneW0/edit?usp=sharing)
 ### 3.2.2 Lógica das Responsabilidades
 ### 
 **Classe:** Posse
